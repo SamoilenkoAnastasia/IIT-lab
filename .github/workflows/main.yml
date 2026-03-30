@@ -50,7 +50,7 @@ jobs:
           password: ${{ secrets.DOCKERHUB_TOKEN }}
 
       - name: Build Docker image
-        run: docker build -t ivannakotyk/lab5-cicd:latest .
+        run: docker build -t anastasia03s/lab5docker:latest .
 
       - name: Push Docker image
-        run: docker push ivannakotyk/lab5-cicd:latest
+        run: docker push anastasia03s/lab5docker:latest
